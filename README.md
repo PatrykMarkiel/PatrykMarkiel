@@ -2,7 +2,7 @@
 
 I'm a developer focused on **C#** and **.NET**, interested in continuous learning and self-improvement, currently im working on an indie 2D game called Tales of Rivermoor.
 
-# 🧠 My Skills
+# My Skills
 
 <p align="center">
 
